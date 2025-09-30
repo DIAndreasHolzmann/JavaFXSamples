@@ -1,5 +1,5 @@
 module JavFXSamples {
 	requires javafx.controls;
 	
-	opens application to javafx.graphics, javafx.fxml;
+	opens test.application to javafx.graphics, javafx.fxml;
 }
