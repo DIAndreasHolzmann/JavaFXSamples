@@ -39,7 +39,7 @@ public class FXVideo extends Application {
 		// Create Play and Stop player control buttons and add action
 		// event handlers to them
 		Button playBtn = new Button("Play");
-		playBtn.setOnAction(e -> {
+		playBtn.setOnAction(_ -> {
 			if (player.getStatus() == PLAYING) {
 				player.stop();
 				player.play();
@@ -49,7 +49,7 @@ public class FXVideo extends Application {
 		});
 
 		Button stopBtn = new Button("Stop");
-		stopBtn.setOnAction(e -> player.stop());
+		stopBtn.setOnAction(_ -> player.stop());
 		
 		// Add an error handler
 		player.setOnError(() -> System.out.println(player.getError().getMessage()));

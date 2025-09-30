@@ -22,7 +22,7 @@ public class FXFileBrowser extends Application {
 		treeView.setShowRoot(false);
 
 		// Set a cell factory to display only file name
-		treeView.setCellFactory((TreeView<Path> tv) -> {
+		treeView.setCellFactory((TreeView<Path> _) -> {
 			TreeCell<Path> cell = new TreeCell<Path>() {
 				@Override
 				public void updateItem(Path item, boolean empty) {

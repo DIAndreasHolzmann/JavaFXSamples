@@ -177,11 +177,11 @@ public class FXMasterDetailView extends Application {
 	     
 	     // Buttons zum Speichern und Abbrechen der Änderungen
 	     Button cancelbtn = new Button("Abbruch");
-	     cancelbtn.setOnAction(w -> { onCancelClicked(); } );
+	     cancelbtn.setOnAction(_ -> { onCancelClicked(); } );
 	     grid.add(cancelbtn, 0, 5);
 	     
 	     Button savebtn = new Button("Speichern");
-	     savebtn.setOnAction(e -> { onSaveButtomClicked();} );
+	     savebtn.setOnAction(_ -> { onSaveButtomClicked();} );
 	     HBox hbBtn = new HBox(10);
 	     hbBtn.setAlignment(Pos.BOTTOM_RIGHT);
 	     hbBtn.getChildren().add(savebtn);
@@ -242,10 +242,10 @@ public class FXMasterDetailView extends Application {
         detailView.setDisable(true);
    
         Button deletebtn = new Button("Löschen");
-	    deletebtn.setOnAction(e -> { onDeleteButtomClicked();} );
+	    deletebtn.setOnAction(_ -> { onDeleteButtomClicked();} );
 
 	    Button addbtn = new Button("Neu");
-	    addbtn.setOnAction(e -> { onAddButtomClicked();} );
+	    addbtn.setOnAction(_ -> { onAddButtomClicked();} );
         HBox tableBottom =  new HBox(10);
         
         tableBottom.getChildren().add(addbtn);

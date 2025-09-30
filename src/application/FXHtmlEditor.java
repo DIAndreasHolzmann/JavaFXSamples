@@ -40,10 +40,10 @@ public class FXHtmlEditor extends Application {
 		Button openDirBtn = new Button("Open Directory");
 		Button saveBtn = new Button("Save");
 		Button closeBtn = new Button("Close");
-		openBtn.setOnAction(e -> openFile());
-		saveBtn.setOnAction(e -> saveFile());
-		closeBtn.setOnAction(e -> stage.close());
-		openDirBtn.setOnAction(e -> openDirectory());
+		openBtn.setOnAction(_ -> openFile());
+		saveBtn.setOnAction(_ -> saveFile());
+		closeBtn.setOnAction(_ -> stage.close());
+		openDirBtn.setOnAction(_ -> openDirectory());
 
 		HBox buttons = new HBox(20, openBtn, saveBtn, closeBtn, openDirBtn);
 		buttons.setAlignment(Pos.CENTER_RIGHT);

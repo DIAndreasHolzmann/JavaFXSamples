@@ -38,7 +38,7 @@ public class FXAudio extends Application {
 		playBtn.setOnAction( _ -> audioClip.play());
 		stopBtn.setOnAction( _ -> audioClip.stop());
 		
-		
+		// HBOX Constructor with spacing and children
 		HBox hbox = new HBox(5, playBtn, stopBtn);
 		hbox.setStyle("-fx-padding: 10;");
 		

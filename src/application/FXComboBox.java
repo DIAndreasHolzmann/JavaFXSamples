@@ -56,7 +56,7 @@ public class FXComboBox extends Application {
         StringProperty priorityProp =  new SimpleStringProperty();
         priorityProp.bindBidirectional(priorityComboBox.valueProperty());
         // Change Listener 
-        priorityComboBox.valueProperty().addListener((event) -> priortyChanged());
+        priorityComboBox.valueProperty().addListener((_) -> priortyChanged());
         
         GridPane grid = new GridPane();
         grid.setVgap(4);

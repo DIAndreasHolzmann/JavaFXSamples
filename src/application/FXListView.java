@@ -28,7 +28,7 @@ public class FXListView extends Application  {
         listView.getItems().add("Porsche");
 
         Button button = new Button("View auslesen");
-        button.setOnAction( e -> { 
+        button.setOnAction( _ -> { 
         	// Single Selection Mode
         	// Im Multi Mode wird mit den Methoden getSelectedIndex() und
         	// getSelectedItem() nur eine der gewählten Zeile angesprochen.

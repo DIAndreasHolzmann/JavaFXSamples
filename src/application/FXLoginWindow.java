@@ -88,7 +88,7 @@ public class FXLoginWindow extends Application {
 	        }
 	    	);
 	     */
-	     btn.setOnAction( (ActionEvent e) -> { onLoginClick(); } ); 
+	     btn.setOnAction( (ActionEvent _) -> { onLoginClick(); } ); 
 		
 	     
 	     primaryStage.show();
