@@ -22,10 +22,10 @@ public class FXWebViewAndMenu extends Application {
 		webview = new WebView(); 
 
 		MenuItem yahoo = new MenuItem("Yahoo");
-		yahoo.setOnAction(e -> loadPage("http://www.yahoo.com"));
+		yahoo.setOnAction(_ -> loadPage("http://www.yahoo.com"));
 
 		MenuItem google = new MenuItem("Google");
-		google.setOnAction(e -> loadPage("http://www.google.com"));
+		google.setOnAction(_ -> loadPage("http://www.google.com"));
 	
 		// Add menu items to the MenuButton
 		MenuButton links = new MenuButton("Visit");
